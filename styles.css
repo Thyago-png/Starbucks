@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    padding-top: 20px;
+    padding-right: 100px;
+    padding-left: 100px;
+}
+
+.content {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.text-box {
+    width: 600px;
+}
+
+h1 {
+    color: #333;
+    font-size: 60px;
+    font-weight: bold;
+}
+
+span {
+    color: #017143;
+    font-size: 70px;
+    font-weight: 900;
+}
+
+p {
+    font-size: 16px;
+}
+
+button {
+    background: #017143;
+    color: #ffffff;
+    border-radius: 40px;
+    border: none;
+    padding: 10px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+button:hover {
+    background: #018950;
+}
+
+.image-box {
+    width: 600px;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 250px;
+}
+
+.starbucks {
+    width: 340px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+}
+
+.menu-button {
+    width: 60px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.menu-button:hover {
+    transform: translateY(-30px);
+}
+
+.circle {
+    width: 100%;
+    height: 100%;
+    background: #017143;
+    position: absolute;
+    top: 0;
+    left: 0;
+    clip-path: circle(600px at right 800px);
+    z-index: -1;
+}
+
+@media (max-width: 900px) {
+    body {
+        padding: 20px 30px 40px;
+    }
+
+    .content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .text-box {
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .image-box {
+        width: 100%;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+
+    span {
+        font-size: 50px;
+    }
+
+    .circle {
+        clip-path: circle(380px at right 800px);
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 20px 30px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    span {
+        font-size: 38px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    .menu {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .menu-button {
+        width: 48px;
+    }
+
+    .starbucks {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .circle {
+        clip-path: circle(250px at center bottom);
+    }
+}
